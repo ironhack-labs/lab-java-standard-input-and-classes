@@ -29,7 +29,7 @@ class Intern extends Employee {
 public class Main {
     public static void main(String[] args) {
         Employee[] employees = new Employee[10];
-        
+        // I added 10 employees, some of them are interns with salary limits
         employees[0] = new Employee("Elvin", "elvin@test.com", 30, 25000);
         employees[1] = new Intern("Aysel", "aysel@test.com", 21, 25000); // Maaş limitlənəcək
         employees[2] = new Employee("Murad", "murad@test.com", 35, 30000);
