@@ -26,7 +26,6 @@ class Intern extends Employee {
         super(name, email, age, Math.min(salary, MAX_INTERN_SALARY));
     }
 }
-
 public class Main {
     public static void main(String[] args) {
         Employee[] employees = new Employee[10];
