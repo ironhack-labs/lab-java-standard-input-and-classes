@@ -1,0 +1,10 @@
+Name: Alice Johnson, Email: alice@company.com, Age: 28, Salary: 55000.0
+Name: Bob Smith, Email: bob@company.com, Age: 35, Salary: 72000.0
+Name: Carol Davis, Email: carol@company.com, Age: 24, Salary: 48000.0
+Name: David Brown, Email: david@company.com, Age: 41, Salary: 98000.0
+Name: Eve Wilson, Email: eve@company.com, Age: 30, Salary: 65000.0
+Name: Frank Miller, Email: frank@company.com, Age: 27, Salary: 52000.0
+Name: Grace Taylor, Email: grace@company.com, Age: 33, Salary: 81000.0
+Name: Hank Anderson, Email: hank@company.com, Age: 29, Salary: 60000.0
+Name: Ivy Thomas, Email: ivy@company.com, Age: 26, Salary: 51000.0
+Name: Jack Moore, Email: jack@company.com, Age: 38, Salary: 90000.0
