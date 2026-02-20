@@ -1,0 +1,10 @@
+Name: Alice Johnson Email: alice@company.com Age: 28 Salary: 52000.0
+Name: Bob Smith Email: bob@company.com Age: 35 Salary: 68000.0
+Name: Cathy Brown Email: cathy@company.com Age: 24 Salary: 47000.0
+Name: David Lee Email: david@company.com Age: 41 Salary: 82000.0
+Name: David Lee Email: david@company.com Age: 41 Salary: 82000.0
+Name: David Lee Email: david@company.com Age: 41 Salary: 82000.0
+Name: David Lee Email: david@company.com Age: 41 Salary: 82000.0
+Name: David Lee Email: david@company.com Age: 41 Salary: 82000.0
+Name: David Lee Email: david@company.com Age: 41 Salary: 82000.0
+Name: David Lee Email: david@company.com Age: 41 Salary: 82000.0
