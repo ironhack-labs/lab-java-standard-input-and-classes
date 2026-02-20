@@ -9,6 +9,13 @@ public class Main {
                 new Employee("Bob Smith", "bob@company.com", 35, 68000),
                 new Employee("Cathy Brown", "cathy@company.com", 24, 47000),
                 new Employee("David Lee", "david@company.com", 41, 82000),
+                new Employee("David Lee", "david@company.com", 41, 82000),
+                new Employee("David Lee", "david@company.com", 41, 82000),
+                new Employee("David Lee", "david@company.com", 41, 82000),
+                new Employee("David Lee", "david@company.com", 41, 82000),
+                new Employee("David Lee", "david@company.com", 41, 82000),
+                new Employee("David Lee", "david@company.com", 41, 82000),
+
         };
 
         try (BufferedWriter writer = new BufferedWriter(new FileWriter("employees.txt"))) {
