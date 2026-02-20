@@ -1,0 +1,5 @@
+Ad: Elvin, Email: elvin@test.com, Yaş: 30, Maaş: 25000.00
+Ad: Aysel, Email: aysel@test.com, Yaş: 21, Maaş: 20000.00
+Ad: Murad, Email: murad@test.com, Yaş: 35, Maaş: 30000.00
+Ad: Leyla, Email: leyla@test.com, Yaş: 20, Maaş: 15000.00
+Ad: Səbinə, Email: sabina@test.com, Yaş: 28, Maaş: 22000.00
