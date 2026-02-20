@@ -183,3 +183,15 @@ Once you finish the assignment, submit a URL link to your repository or your pul
   ```
 
 </details>
+
+## Solution Notes
+
+- The `Employee` class includes getters/setters and a `toFileLine()` helper for output formatting.
+- The `Intern` class enforces a salary cap of 20000 in both constructor and setter.
+- Running `Main` creates 10 employees and writes them to `employees.txt` in the project root.
+
+## How to run
+
+1. Open `LabProject` as a Maven project in IntelliJ.
+2. Run `org.example.Main`.
+3. Check `employees.txt` in the project root.
