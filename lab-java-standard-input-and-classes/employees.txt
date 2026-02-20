@@ -1,0 +1,10 @@
+Name: Alice Smith, Email: alice@example.com, Age: 30, Salary: 70000.0
+Name: Bob Jones, Email: bob@example.com, Age: 35, Salary: 80000.0
+Name: Charlie Brown, Email: charlie@example.com, Age: 28, Salary: 60000.0
+Name: Dana White, Email: dana@example.com, Age: 40, Salary: 75000.0
+Name: Eve Adams, Email: eve@example.com, Age: 45, Salary: 90000.0
+Name: Frank Wright, Email: frank@example.com, Age: 50, Salary: 85000.0
+Name: Grace Lee, Email: grace@example.com, Age: 32, Salary: 72000.0
+Name: Harry Styles, Email: harry@example.com, Age: 27, Salary: 68000.0
+Name: Ivy Green, Email: ivy@example.com, Age: 22, Salary: 20000.0
+Name: Jack Frost, Email: jack@example.com, Age: 24, Salary: 15000.0
