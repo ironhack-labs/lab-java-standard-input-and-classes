@@ -1,0 +1,10 @@
+Name: Nihad | Email: nihads@mail.com | Age: 19 | Salary: 20000
+Name: Rashad | Email: rashad@mail.ru | Age: 26 | Salary: 5000
+Name: Ulvi | Email: Ulvi@mail.com | Age: 20 | Salary: 6000
+Name: Ruzi | Email: ruzi@mail.com | Age: 20 | Salary: 7000
+Name: Yaqut | Email: yaqut@mail.com | Age: 20 | Salary: 5000
+Name: Joao | Email: joao@mail.com | Age: 40 | Salary: 100000
+Name: Elshad | Email: elshad@mail.com | Age: 28 | Salary: 10000
+Name: Justin | Email: Justin@mail.com | Age: 30 | Salary: 15000
+Name: Antoan | Email: antoan@mail.com | Age: 25 | Salary: 20000
+Name: Max | Email: max@mail.com | Age: 30 | Salary: 10000
