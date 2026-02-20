@@ -1,0 +1,10 @@
+Ali,ali@mail.com,25,1500.0
+Veli,veli@mail.com,30,2000.0
+Aysel,aysel@mail.com,28,1800.0
+Murad,murad@mail.com,35,2500.0
+Nigar,nigar@mail.com,22,1200.0
+Rauf,rauf@mail.com,40,3000.0
+Leyla,leyla@mail.com,27,1700.0
+Tural,tural@mail.com,33,2200.0
+Sabina,sabina@mail.com,29,1900.0
+Kamran,kamran@mail.com,31,2100.0
