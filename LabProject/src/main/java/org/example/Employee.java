@@ -42,7 +42,6 @@ public class Employee {
         else {
             this.age=age;
         }
-
     }
     public double getSalary() {
         return salary;
@@ -54,5 +53,8 @@ public class Employee {
         this.salary=salary;
         }
     }
-
+    public String toFileLine() {
+        return String.format(
+                "Name: %s, Email: %s, Age: %d, Salary: %.2f",name,email, age, salary);
+    }
 }
