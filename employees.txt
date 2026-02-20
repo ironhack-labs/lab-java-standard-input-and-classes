@@ -1,0 +1,10 @@
+Informations of:Farid-- Email:farid@gmail.com-- Age:19-- Salary:20000
+Informations of:Ayan-- Email:ayan@gmail.com-- Age:20-- Salary:20000
+Informations of:Leyla-- Email:leyla@gmail.com-- Age:21-- Salary:20000
+Informations of:Kamran-- Email:kamran@gmail.com-- Age:22-- Salary:20000
+Informations of:Nihat-- Email:nihat@gmail.com-- Age:23-- Salary:20000
+Informations of:Sabina-- Email:sabina@gmail.com-- Age:18-- Salary:20000
+Informations of:Orxan-- Email:orxan@gmail.com-- Age:24-- Salary:20000
+Informations of:Emil-- Email:emil@gmail.com-- Age:20-- Salary:20000
+Informations of:Gunel-- Email:gunel@gmail.com-- Age:19-- Salary:20000
+Informations of:Rauf-- Email:rauf@gmail.com-- Age:22-- Salary:20000
