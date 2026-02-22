@@ -1,0 +1,12 @@
+Name                      Email                           Age    Salary (₼)
+--------------------------------------------------------------------------------
+Aysel Mammadova          aysel.m@company.az              27      3800.00 ₼
+Elvin Hasanov            elvin.h@company.az              34      5400.75 ₼
+Leyla Aliyeva            leyla.a@company.az              23      2950.50 ₼
+Rufat Ismayilov          rufat.i@company.az              41      6200.00 ₼
+Nigar Rahimova           nigar.r@company.az              21      2650.25 ₼
+Zaur Abbasov             zaur@intern.company.az          20     14500.00 ₼  [Intern]
+Gunel Taghiyeva          gunel@intern.company.az         19     18000.00 ₼  [Intern]
+Emil Novruzov            emil@intern.company.az          22     19950.00 ₼  [Intern]
+Aylin Karimova           aylin@intern.company.az         20     12000.00 ₼  [Intern]
+Tural Ahmadov            tural@intern.company.az         21     16500.00 ₼  [Intern]
