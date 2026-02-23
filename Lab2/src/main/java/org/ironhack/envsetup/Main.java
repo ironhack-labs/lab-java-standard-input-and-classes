@@ -15,10 +15,10 @@ public class Main {
         employees.add(new Employee("Elena", "elena@email.com", 27, 47000));
         employees.add(new Employee("Frank", "frank@email.com", 35, 52000));
         employees.add(new Intern("George", "george@email.com", 23, 19000));
-        employees.add(new Intern("Hannah", "hannah@email.com", 21, 22000)); // salary 20000 olacaq
+        employees.add(new Intern("Hannah", "hannah@email.com", 21, 22000));
         employees.add(new Employee("Ian", "ian@email.com", 40, 60000));
         employees.add(new Employee("Jane", "jane@email.com", 29, 48000));
-        // Add more employees/interns until you reach 10
+
 
         try (PrintWriter writer = new PrintWriter(new FileWriter("employees.txt"))) {
             for (Employee emp : employees) {
